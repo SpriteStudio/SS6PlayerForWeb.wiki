@@ -27,6 +27,12 @@ SpriteStudio6SDKに付属されているSs6converterで出力するssbpファイ
 SS6Playerの対応しているフォーマットバージョンを確認し、対応したSs6converterを使用してください。  
 
 ## <a name="use">使用手順
+### npm インストール
+SS6Player のトランスパイルに npm コマンドが必要になります。
+npm コマンドは下記よりダウンロードしてください。
+
+[npm ダウンロードページ](https://nodejs.org/ja/download/)
+
 ### アニメーションデータの作成方法
 アニメーションデータを再生するには sspj ファイルから ssfb ファイルを作成する必要があります。
 ssfb ファイルは Ss6Converter から作製します。
@@ -37,6 +43,8 @@ Ss6Converter については[こちらを参照してください](https://githu
 Player をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/Player/sample.js) となります。
 
 ### サンプル動作確認
+Player/sample.js をローカル環境で動作させる方法になります。
+
 1. `npm i` で依存 node モジュールをダウンロードします
 2. `npm run build` で ts ファイルをトランスコンパイルし js ファイルを生成します。
 3. `npm run view` で http サーバを起動し、ブラウザを起動します。
