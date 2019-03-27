@@ -2,7 +2,7 @@
 - [概要](#about)
 - [ライセンス](../blob/master/LICENSE)
 - [対応バージョン](#taiou)
-- [対応バージョン一覧](compatible_sdk_versions)
+- [対応バージョン一覧](compatible_versions)
 
 ### アップデート
 - [更新履歴master](../commits/master)
