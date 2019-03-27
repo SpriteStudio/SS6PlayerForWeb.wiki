@@ -8,23 +8,12 @@
 
 ## <a name="about">概要</a>
 
-OPTPiX SpriteStudio 6 で制作したアニメーションデータを ブラウザ 上で再生するためのプログラムです。  
+OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラウザ 上で再生するためのプログラムです。  
 更新内容は [Releases](../releases) を参照してください。
   
 ## <a name="taiou">対応バージョン
-過去バージョンについては[対応バージョン一覧](compatible_sdk_versions)を参照してください。  
 
-- 対応するSpriteStudio 6 SDKのバージョン  
-対応するssbpファイルのフォーマットバージョンは11です。  
-OPTPiX SpriteStudio 6 SDK v1.6.xに含まれるSs6Converterで動作確認をしています。  
-
-- 対応するSpriteStudio 6 のバージョン  
-OPTPiX SpriteStudio Ver.6.2.1に対応しています。    
-  
-## （重要）SS6PlayerとSpriteStudio6SDKの互換性について  
-SpriteStudio6SDKに付属されているSs6converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
-[フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
-SS6Playerの対応しているフォーマットバージョンを確認し、対応したSs6converterを使用してください。  
+本プレイヤーが対応するSDK/SpriteStudio のバージョンについては[対応バージョン一覧](compatible_versions)を参照してください。  
 
 ## <a name="use">使用手順
 ### npm インストール
@@ -35,7 +24,7 @@ npm コマンドは下記よりダウンロードしてください。
 
 ### アニメーションデータの作成方法
 アニメーションデータを再生するには sspj ファイルから ssfb ファイルを作成する必要があります。
-ssfb ファイルは Ss6Converter から作製します。
+ssfb ファイルは Ss6Converter から作成します。
 
 Ss6Converter については[こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
