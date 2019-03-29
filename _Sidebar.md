@@ -1,14 +1,14 @@
 ### はじめに
 - [概要](Home#about)
 - [ライセンス](../blob/master/LICENSE)
-- [対応バージョン](Home#taiou)
-- [対応バージョン一覧](compatible_versions)
+- [依存ライブラリのライセンス](ThirdPartyLicenses.md)
+- [対応するSDK/SpriteStudioのバージョン](Home#taiou)
 
 ### アップデート
-- [更新履歴master](../commits/master)
-- [更新履歴develop](../commits/develop)
+- [更新履歴](../releases)
+- [対応予定](../projects/2)
+- [未対応の課題](../projects/1)
 - [既知の不具合](../issues?labels=bug&page=1&state=open)
-- [未対応の課題](../issues?q=is%3Aopen+-label%3Aquestion+-label%3Abug)
 
 ### 使い方
 - [使用手順](Home#use)
