@@ -9,9 +9,21 @@
 ## <a name="about">概要</a>
 
 OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラウザ 上で再生するためのプログラムです。  
-更新内容は [Releases](../releases) を参照してください。
-  
-## <a name="taiou">互換性
+
+## <a name="license">ライセンス</a>
+
+- [本プログラムのライセンス](../blob/master/LICENSE)
+- [依存ライブラリのライセンス](../blob/master/ThirdPartyLicenses.md)
+
+## <a name="status">対応状況</a>
+
+- [更新履歴](../releases)
+- [対応機能一覧 - SS6PlayerForWeb](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/) 最新版での対応機能一覧です。
+- [対応予定](../projects/2) 次のリリースに反映予定の機能、改善、不具合修正です。
+- [未対応の課題](../projects/1) 対応時期が未定の課題です。
+- [既知の不具合](../issues?labels=bug&page=1&state=open) 現在、把握されている未修正の不具合です。
+
+## <a name="compatibility">SpriteStudioとの互換性
 
 本プレイヤーが対応するSDK/SpriteStudio のバージョンについては[対応バージョン一覧](compatible_versions)を参照してください。  
 
