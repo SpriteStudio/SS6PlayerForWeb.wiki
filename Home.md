@@ -11,7 +11,7 @@
 OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラウザ 上で再生するためのプログラムです。  
 
 本プログラムを利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/Player/index.html)です。  
-オリジナルデータは[こちら](https://www.webtech.co.jp/help/ja/spritestudio/download/sample/#character_making)からダウンロードできます。
+オリジナルデータは[こちら](https://www.webtech.co.jp/help/ja/spritestudio/download/sample/#basic_anime)からダウンロードできます。
 
 ## <a name="license">ライセンス</a>
 
