@@ -2,10 +2,10 @@
 - [概要](Home#about)
 - [ライセンス](../blob/master/LICENSE)
 - [依存ライブラリのライセンス](../blob/master/ThirdPartyLicenses.md)
-- [対応するSDK/SpriteStudioのバージョン](Home#taiou)
 
 ### アップデート
 - [更新履歴](../releases)
+- [互換性](Home#taiou)
 - [対応予定](../projects/2)
 - [未対応の課題](../projects/1)
 - [既知の不具合](../issues?labels=bug&page=1&state=open)
