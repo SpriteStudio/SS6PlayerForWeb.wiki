@@ -1,14 +1,16 @@
 ### はじめに
 - [概要](Home#about)
-- [ライセンス](../blob/master/LICENSE)
-- [依存ライブラリのライセンス](../blob/master/ThirdPartyLicenses.md)
+- [ライセンス](Home#license)
 
-### アップデート
+### 対応状況
 - [更新履歴](../releases)
-- [互換性](Home#taiou)
+- [対応機能一覧 - SS6PlayerForWeb](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)
 - [対応予定](../projects/2)
 - [未対応の課題](../projects/1)
 - [既知の不具合](../issues?labels=bug&page=1&state=open)
+
+### 互換性
+- [SpriteStudio/SDK との互換性](Home#compatibility)
 
 ### 使い方
 - [使用手順](Home#use)
