@@ -39,15 +39,17 @@ Player/sample.js をローカル環境で動作させる方法になります。
 3. `npm run view` で http サーバを起動し、ブラウザを起動します。
 
 ## <a name="seigen">制限される機能
-### 使用可能なアトリビュートについて  
-SpriteStudio上で使用できるアトリビュートだけ表示するには、リポジトリに含まれる「plugins」フォルダを「マイドキュメント\SpriteStudio」にコピーしてください。  
-プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。    
-- SS6PlayerForWeb
  
-使用できるアトリビュートの詳細は互換性一覧を確認してください。  
+#### 使用できるアトリビュート、拡張機能、ブレンド方法等の詳細は互換性一覧を確認してください。  
 [OPTPiX SpriteStudio 互換性の比較表 SS6PlayerForWeb](
 https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
 
+#### SpriteStudio で利用できる機能を上記の設定に制限し、準拠させることができます。
+
+1. SpriteStudio を終了した状態で、[プレイヤー設定ファイル](https://github.com/SpriteStudio/SS6PlayerForWeb/blob/master/plugins/player_settings/SS6PlayerForWeb.ss-playersettings)を`マイドキュメント\SpriteStudio\plugins\player_settings\` フォルダ内にコピーします。(macOS では、`マイドキュメント`は`書類`になります)
+1. SpriteStudio を起動し、プロジェクト設定→互換性設定→再生対象のプラットフォームにて、`SS6PlayerForWeb vX.X.X` を選択します。
+
+設定の手順については[こちら](https://www.webtech.co.jp/help/ja/spritestudio/guide/tips/add_compatible/#add_compatible)も参考にしてください。(Unity の記載をWeb に読み替えてください)
 
 ## <a name="download">ダウンロード
 [各バージョンのダウンロードはこちら](../releases)  
