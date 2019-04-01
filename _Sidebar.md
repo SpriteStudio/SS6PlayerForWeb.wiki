@@ -1,7 +1,7 @@
 ### はじめに
 - [概要](Home#about)
 - [ライセンス](../blob/master/LICENSE)
-- [依存ライブラリのライセンス](ThirdPartyLicenses.md)
+- [依存ライブラリのライセンス](../blob/master/ThirdPartyLicenses.md)
 - [対応するSDK/SpriteStudioのバージョン](Home#taiou)
 
 ### アップデート
