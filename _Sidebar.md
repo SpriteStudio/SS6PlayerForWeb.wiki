@@ -6,7 +6,7 @@
 - [更新履歴](../releases)
 - [対応機能一覧 - SS6PlayerForWeb](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)
 - [対応予定](../projects/2)
-- [未対応の課題](../projects/1)
+- [未定の課題](../projects/1)
 - [既知の不具合](../issues?labels=bug&page=1&state=open)
 
 ### 互換性
