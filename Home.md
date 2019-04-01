@@ -11,7 +11,7 @@
 OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラウザ 上で再生するためのプログラムです。  
 更新内容は [Releases](../releases) を参照してください。
   
-## <a name="taiou">対応バージョン
+## <a name="taiou">互換性
 
 本プレイヤーが対応するSDK/SpriteStudio のバージョンについては[対応バージョン一覧](compatible_versions)を参照してください。  
 
