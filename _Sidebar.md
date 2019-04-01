@@ -14,6 +14,7 @@
 
 ### 使い方
 - [使用手順](Home#use)
+- [APIリファレンス](https://spritestudio.github.io/SS6PlayerForWeb/api/index.html)
 
 ### ご注意
 - [制限される機能](Home#seigen)  
