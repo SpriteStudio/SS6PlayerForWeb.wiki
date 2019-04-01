@@ -19,9 +19,9 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラ
 
 - [更新履歴](../releases)
 - [対応機能一覧 - SS6PlayerForWeb](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/) 最新版で対応している機能の一覧です。
-- [対応予定](../projects/2) 次のリリースに反映予定の機能、改善、不具合修正です。
+- [対応予定](../projects/2) 次のリリースに反映予定の機能追加、改善、不具合修正です。
 - [未定の課題](../projects/1) 対応時期が未定の課題です。
-- [既知の不具合](../issues?labels=bug&page=1&state=open) 現在、把握されている未修正の不具合です。
+- [既知の不具合](../issues?labels=bug&page=1&state=open) 現在報告されている不具合です。
 
 ## <a name="compatibility">SpriteStudioとの互換性
 
