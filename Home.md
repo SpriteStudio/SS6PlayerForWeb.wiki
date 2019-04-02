@@ -25,6 +25,7 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラ
 - [対応予定](../projects/2) 次のリリースに反映予定の機能追加、改善、不具合修正です。
 - [未定の課題](../projects/1) 対応時期が未定の課題です。
 - [既知の不具合](../issues?labels=bug&page=1&state=open) 現在報告されている不具合です。
+- マスク機能について：PIXI.js の仕様と SpriteStudio のマスクパーツの動作仕様の違いから対応の目処が立たず保留になっています。申し訳ありません。独自に対応させる場合は、feature/mask ブランチを参考にしてください。
 
 ## <a name="compatibility">SpriteStudioとの互換性
 
