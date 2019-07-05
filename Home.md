@@ -31,7 +31,7 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラ
 
 本プレイヤーが対応するSDK/SpriteStudio のバージョンについては[対応バージョン一覧](compatible_versions)を参照してください。  
 
-## <a name="use">使用手順
+## <a name="use">使用手順</a>
 ### npm インストール
 SS6Player のトランスパイルに npm コマンドが必要になります。
 npm コマンドは下記よりダウンロードしてください。
@@ -45,14 +45,15 @@ ssfb ファイルは Ss6Converter から作成します。
 Ss6Converter については[こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
 ### Player の組み込み方法
-Player をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/Player/sample.js) となります。
+Player をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/packages/ss6player-pixi/Player/sample.js) となります。
 
 ### サンプル動作確認
 Player/sample.js をローカル環境で動作させる方法になります。
 
 1. `npm i` で依存 node モジュールをダウンロードします
-2. `npm run build` で ts ファイルをトランスコンパイルし js ファイルを生成します。
-3. `npm run view` で http サーバを起動し、ブラウザを起動します。
+2. `npm run bootstrap` で初期設定をします。
+3. `npm run build` で ts ファイルをトランスコンパイルし js ファイルを生成します。
+4. `npm run view` で http サーバを起動し、ブラウザを起動します。
 
 ## <a name="seigen">制限される機能
  
