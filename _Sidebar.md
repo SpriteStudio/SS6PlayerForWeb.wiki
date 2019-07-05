@@ -14,7 +14,8 @@
 
 ### 使い方
 - [使用手順](Home#use)
-- [APIリファレンス](https://spritestudio.github.io/SS6PlayerForWeb/api/index.html)
+- [ssfblib API リファレンス](https://spritestudio.github.io/SS6PlayerForWeb/ssfblib_api/modules/ss.ssfb.html)
+- [ss6player-pixi APIリファレンス](https://spritestudio.github.io/SS6PlayerForWeb/ss6player_pixi_api/index.html)
 
 ### ご注意
 - [制限される機能](Home#seigen)  
