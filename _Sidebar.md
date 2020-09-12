@@ -14,6 +14,7 @@
 - [SpriteStudio/SDK との互換性](Home#compatibility)
 
 ### 使い方
+- [準備](Home#prepare)
 - [使用手順](Home#use)
 - [ssfblib API リファレンス](https://spritestudio.github.io/SS6PlayerForWeb/ssfblib_api/modules/ss.ssfb.html)
 - [ss6player-pixi APIリファレンス](https://spritestudio.github.io/SS6PlayerForWeb/ss6player_pixi_api/index.html)
