@@ -8,15 +8,24 @@
 
 ## <a name="about">概要</a>
 
-OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラウザ 上で再生するためのプログラムです。  
+OPTPiX SpriteStudio 6 で制作したアニメーションデータを Web ブラウザ上で再生するためのプログラム集です。
 
-本プログラムを利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/Player/index.html)です。  
-オリジナルデータは[こちら](https://www.webtech.co.jp/help/ja/spritestudio/download/sample/#basic_anime)からダウンロードできます。
+下記の構成となっています。
 
-## <a name="license">ライセンス</a>
+- [ssfblib](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfblib)
+    - アニメーションデータファイル ssfb をパースするライブラリです。
+- [ss6player-pixi](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ss6player-pixi)
+    - [pixi.js](https://www.pixijs.com/) 上でアニメーションを再生するプレイヤーライブラリです。
+- [ssfb-cli](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfb-cli)
+    - アニメーションデータファイル ssfb のアニメ名一覧を表示する CLI コマンドです。
+- [ssfbviewer](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfbviewer)
+    - アニメーションデータファイル ssfb のデータをブラウザ上で表示するデバッグツールです。
 
-- [本プログラムのライセンス](../blob/master/LICENSE)
-- [依存ライブラリのライセンス](../blob/master/ThirdPartyLicenses.md)
+
+## <a name="demo">デモ</a>
+ss6player-pixi を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/Player/index.html)です。  
+
+再生で利用しているアニメーションのオリジナルデータは[こちら](https://www.webtech.co.jp/help/ja/spritestudio/download/sample/#basic_anime)からダウンロードできます。
 
 ## <a name="status">対応状況</a>
 
@@ -32,20 +41,22 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Webブラ
 本プレイヤーが対応するSDK/SpriteStudio のバージョンについては[対応バージョン一覧](compatible_versions)を参照してください。  
 
 ## <a name="use">使用手順</a>
+ss6player-pixi の使用手順について説明します。
+
 ### npm インストール
-SS6Player のトランスパイルに npm コマンドが必要になります。
+SS6Player For Web のトランスパイルに npm コマンドが必要になります。
 npm コマンドは下記よりダウンロードしてください。
 
 [npm ダウンロードページ](https://nodejs.org/ja/download/)
 
 ### アニメーションデータの作成方法
-アニメーションデータを再生するには sspj ファイルから ssfb ファイルを作成する必要があります。
+ss6player-pixi でアニメーションデータを再生するには sspj ファイルから ssfb ファイルを作成する必要があります。
 ssfb ファイルは Ss6Converter から作成します。
 
 Ss6Converter については[こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
-### Player の組み込み方法
-Player をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/packages/ss6player-pixi/Player/sample.js) となります。
+### ss6player-pixi の組み込み方法
+ss6player-pixi をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/packages/ss6player-pixi/Player/sample.js) となります。
 
 ### サンプル動作確認
 Player/sample.js をローカル環境で動作させる方法になります。
@@ -53,7 +64,7 @@ Player/sample.js をローカル環境で動作させる方法になります。
 1. `npm i` で依存 node モジュールをダウンロードします
 2. `npm run bootstrap` で初期設定をします。
 3. `npm run build` で ts ファイルをトランスコンパイルし js ファイルを生成します。
-4. `npm run view` で http サーバを起動し、ブラウザを起動します。
+4. `npm run view` でローカル環境に http サーバを起動し、ブラウザを起動します。
 
 ## <a name="seigen">制限される機能
  
