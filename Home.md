@@ -40,31 +40,67 @@ ss6player-pixi を利用したサンプルアニメーションは[こちら](ht
 
 本プレイヤーが対応するSDK/SpriteStudio のバージョンについては[対応バージョン一覧](compatible_versions)を参照してください。  
 
-## <a name="use">使用手順</a>
-ss6player-pixi の使用手順について説明します。
+## <a name="prepare">準備</a>
+ビルド環境と再生するアニメーションデータの用意します。
+ビルドには node と npm が必要になります。
 
-### npm インストール
-SS6Player For Web のトランスパイルに npm コマンドが必要になります。
-npm コマンドは下記よりダウンロードしてください。
+### node, npm インストール
+SS6Player For Web のトランスパイルに node と npm コマンドが必要になります。
+node, npm コマンドは下記よりダウンロードしてください。
 
 [npm ダウンロードページ](https://nodejs.org/ja/download/)
 
 ### アニメーションデータの作成方法
-ss6player-pixi でアニメーションデータを再生するには sspj ファイルから ssfb ファイルを作成する必要があります。
-ssfb ファイルは Ss6Converter から作成します。
+SpriteStudio 6 のプロジェクトファイル  sspj からアニメーションデータファイル ssfb ファイルをコンバートします。
+コンバートには Ss6Converter を利用します。
 
-Ss6Converter については[こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+Ss6Converter は SpriteStudio6-SDK に同封するツールです。利用方法に関しては[こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
-### ss6player-pixi の組み込み方法
-ss6player-pixi をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/packages/ss6player-pixi/Player/sample.js) となります。
+### 全体ビルド
+SS6PlayerForWeb/ ディレクトリ上で下記コマンドを実行してください
 
-### サンプル動作確認
-Player/sample.js をローカル環境で動作させる方法になります。
+```
+npm i
+npm run bootstrap
+npm run build
+```
 
-1. `npm i` で依存 node モジュールをダウンロードします
-2. `npm run bootstrap` で初期設定をします。
-3. `npm run build` で ts ファイルをトランスコンパイルし js ファイルを生成します。
-4. `npm run view` でローカル環境に http サーバを起動し、ブラウザを起動します。
+## <a name="use">使用手順</a>
+### ss6player-pixi
+#### 組み込み方法
+Player をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/packages/ss6player-pixi/Player/sample.js) となります。
+
+#### サンプル動作確認
+SS6PlayerForWeb/ ディレクトリ上、あるいは SS6PlayerForWeb/packages/ss6player-pixi ディレクトリ上で下記コマンドを実行してください。
+
+```
+npm run view
+```
+
+ローカル環境で http サーバを起動し、ブラウザ上で Player/sample.js の動作を確認できます。
+
+### ssfb-cli
+#### インストール
+SS6PlayerForWeb/packages/ssfb-cli 上で下記コマンドを実行し `ssfb-cli` コマンドをインストールします。
+
+```
+npm i -g
+```
+
+#### 使い方
+引数に ssfb ファイルを渡すと、 ssfb ファイルのアニメーション一覧を表示します。
+
+```
+ssfb-cli ./SS6PlayerForWeb/TestData/MeshBone/Knight.ssbp.ssfb
+Knight_arrow: Arrow_Attack
+Knight_arrow: Setup
+Knight_bomb: Balloon
+Knight_bomb: Bomb_Attack
+Knight_bomb: Dribble
+Knight_bomb: Setup
+Knight_lance: Lance_Attack
+Knight_lance: Setup
+```
 
 ## <a name="seigen">制限される機能
  
