@@ -87,6 +87,9 @@ npm run view
 ローカル環境で http サーバを起動し、ブラウザ上で Player/sample.js の動作を確認できます。
 
 ### ss6player-rpgmakermz
+
+詳細は ss6player-rpgmakermz の [README.md](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/packages/ss6player-rpgmakermz) を参照してください。
+
 #### 組み込み方法
 Player をプログラムへの組み込むサンプルは [SampleProject](../blob/master/packages/ss6player-rpgmakermz/SampleProject/) となります。
 
