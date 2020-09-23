@@ -16,6 +16,8 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Web ブ�
     - アニメーションデータファイル ssfb をパースするライブラリです。
 - [ss6player-pixi](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ss6player-pixi)
     - [pixi.js](https://www.pixijs.com/) 上でアニメーションを再生するプレイヤーライブラリです。
+- [ss6player-rpgmakermz](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/packages/ss6player-rpgmakermz)
+    - [RPGツクールMZ](https://tkool.jp/mz/) 上でアニメーションを再生するプラグインです。
 - [ssfb-cli](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfb-cli)
     - アニメーションデータファイル ssfb のアニメ名一覧を表示する CLI コマンドです。
 - [ssfbviewer](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfbviewer)
