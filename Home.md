@@ -25,9 +25,14 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Web ブ�
 
 
 ## <a name="demo">デモ</a>
-ss6player-pixi を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/Player/index.html)です。  
 
 再生で利用しているアニメーションのオリジナルデータは[こちら](https://www.webtech.co.jp/help/ja/spritestudio/download/sample/#basic_anime)からダウンロードできます。
+
+### ss6player-pixi
+ss6player-pixi を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/Player/index.html)です。  
+
+### ss6player-rpgmakermz
+ss6player-rpgmakermz を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/mz/SampleProject/index.html) です。
 
 ## <a name="status">対応状況</a>
 
@@ -80,6 +85,25 @@ npm run view
 ```
 
 ローカル環境で http サーバを起動し、ブラウザ上で Player/sample.js の動作を確認できます。
+
+### ss6player-rpgmakermz
+#### 組み込み方法
+Player をプログラムへの組み込むサンプルは [SampleProject](../blob/master/packages/ss6player-rpgmakermz/SampleProject/) となります。
+
+#### サンプル動作確認
+SS6PlayerForWeb/ ディレクトリ上で下記コマンドを実行してください。
+
+```
+npm run mzview
+```
+
+あるいは SS6PlayerForWeb/packages/ss6player-rpgmakermz ディレクトリ上で下記コマンドを実行してください。
+
+```
+npm run view
+```
+
+ローカル環境で http サーバを起動し、ブラウザ上で SampleProject の動作を確認できます。
 
 ### ssfb-cli
 #### インストール
