@@ -51,6 +51,14 @@ ss6player-rpgmakermz を利用したサンプルアニメーションは[こち�
 ビルド環境と再生するアニメーションデータの用意します。
 ビルドには node と npm が必要になります。
 
+### ソースコードの取得
+
+zip アーカイブをダウンロードするか [Git](https://git-scm.com/) でリポジトリをクローンしてください。
+
+```bash
+git clone https://github.com/SpriteStudio/SS6PlayerForWeb.git
+```
+
 ### node, npm インストール
 SS6Player For Web のトランスパイルに node と npm コマンドが必要になります。
 node, npm コマンドは下記よりダウンロードしてください。
@@ -74,39 +82,11 @@ npm run build
 
 ## <a name="use">使用手順</a>
 ### ss6player-pixi
-#### 組み込み方法
-Player をプログラムへの組み込むサンプルは [Player/sample.js](../blob/master/packages/ss6player-pixi/Player/sample.js) となります。
-
-#### サンプル動作確認
-SS6PlayerForWeb/ ディレクトリ上、あるいは SS6PlayerForWeb/packages/ss6player-pixi ディレクトリ上で下記コマンドを実行してください。
-
-```
-npm run view
-```
-
-ローカル環境で http サーバを起動し、ブラウザ上で Player/sample.js の動作を確認できます。
+ss6player-pixi の[使い方](../blob/master/packages/ss6player-pixi#%E4%BD%BF%E3%81%84%E6%96%B9) を参照してください。
 
 ### ss6player-rpgmakermz
 
-詳細は ss6player-rpgmakermz の [README.md](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/develop/packages/ss6player-rpgmakermz) を参照してください。
-
-#### 組み込み方法
-Player をプログラムへの組み込むサンプルは [SampleProject](../blob/master/packages/ss6player-rpgmakermz/SampleProject/) となります。
-
-#### サンプル動作確認
-SS6PlayerForWeb/ ディレクトリ上で下記コマンドを実行してください。
-
-```
-npm run mzview
-```
-
-あるいは SS6PlayerForWeb/packages/ss6player-rpgmakermz ディレクトリ上で下記コマンドを実行してください。
-
-```
-npm run view
-```
-
-ローカル環境で http サーバを起動し、ブラウザ上で SampleProject の動作を確認できます。
+ss6player-rpgmakermz の[使い方](../blob/master/packages/ss6player-rpgmakermz#%E4%BD%BF%E3%81%84%E6%96%B9) を参照してください。
 
 ### ssfb-cli
 #### インストール
