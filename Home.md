@@ -18,11 +18,6 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Web ブ�
     - [RPGツクールMZ](https://tkool.jp/mz/) 上でアニメーションを再生するプラグインです。
 - [ssfblib](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfblib)
     - アニメーションデータファイル ssfb をパースするライブラリです。
-- [ssfb-cli](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfb-cli)
-    - アニメーションデータファイル ssfb のアニメ名一覧を表示する CLI コマンドです。
-- [ssfbviewer](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ssfbviewer)
-    - アニメーションデータファイル ssfb のデータをブラウザ上で表示するデバッグツールです。
-
 
 ## <a name="demo">デモ</a>
 
@@ -87,29 +82,6 @@ ss6player-pixi の[使い方](../blob/master/packages/ss6player-pixi#%E4%BD%BF%E
 ### ss6player-rpgmakermz
 
 ss6player-rpgmakermz の[使い方](../blob/master/packages/ss6player-rpgmakermz#%E4%BD%BF%E3%81%84%E6%96%B9) を参照してください。
-
-### ssfb-cli
-#### インストール
-SS6PlayerForWeb/packages/ssfb-cli 上で下記コマンドを実行し `ssfb-cli` コマンドをインストールします。
-
-```
-npm i -g
-```
-
-#### 使い方
-引数に ssfb ファイルを渡すと、 ssfb ファイルのアニメーション一覧を表示します。
-
-```
-ssfb-cli ./SS6PlayerForWeb/TestData/MeshBone/Knight.ssbp.ssfb
-Knight_arrow: Arrow_Attack
-Knight_arrow: Setup
-Knight_bomb: Balloon
-Knight_bomb: Bomb_Attack
-Knight_bomb: Dribble
-Knight_bomb: Setup
-Knight_lance: Lance_Attack
-Knight_lance: Setup
-```
 
 ## <a name="seigen">制限される機能
  
