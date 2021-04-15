@@ -31,6 +31,9 @@ ss6player-pixi を利用したサンプルアニメーションは[こちら](ht
 ### ss6player-rpgmakermz
 ss6player-rpgmakermz を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/mz/SampleProject/index.html) です。
 
+### ss6player-viewer
+ss6player-viewer を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/ViewerPlayer/index.html)です。
+
 ## <a name="status">対応状況</a>
 
 - [更新履歴](../releases)
