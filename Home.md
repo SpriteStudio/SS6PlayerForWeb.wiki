@@ -28,6 +28,8 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Web ブ�
 ### ss6player-pixi
 ss6player-pixi を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/Player/index.html)です。  
 
+ss6player-pixi を利用した UI サンプルは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/ui-examples/index.html)です。
+
 ### ss6player-rpgmakermz
 ss6player-rpgmakermz を利用したサンプルアニメーションは[こちら](https://spritestudio.github.io/SS6PlayerForWeb/mz/SampleProject/index.html) です。
 
