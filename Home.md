@@ -8,7 +8,7 @@ Copyright © CRI Middleware Co., Ltd.
 
 ## <a name="about">概要</a>
 
-OPTPiX SpriteStudio 6 で制作したアニメーションデータを Web ブラウザ上で再生するためのプログラム集です。
+OPTPiX SpriteStudio 7 と 6 で制作したアニメーションデータを Web ブラウザ上で再生するためのプログラム集です。
 
 下記の構成となっています。
 
