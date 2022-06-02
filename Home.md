@@ -90,6 +90,10 @@ ss6player-pixi の[使い方](../blob/master/packages/ss6player-pixi#%E4%BD%BF%E
 
 ss6player-rpgmakermz の[使い方](../blob/master/packages/ss6player-rpgmakermz#%E4%BD%BF%E3%81%84%E6%96%B9) を参照してください。
 
+### ss6player-viewer
+
+ss6player-viewer の[使い方](../blob/master/packages/ss6player-viewer#%E4%BD%BF%E3%81%84%E6%96%B9) を参照してください。
+
 ## <a name="seigen">制限される機能
  
 #### 使用できるアトリビュート、拡張機能、ブレンド方法等の詳細は互換性一覧を確認してください。  
