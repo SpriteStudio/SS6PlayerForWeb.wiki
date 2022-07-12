@@ -67,12 +67,6 @@ node, npm コマンドは下記よりダウンロードしてください。
 
 [npm ダウンロードページ](https://nodejs.org/ja/download/)
 
-### アニメーションデータの作成方法
-SpriteStudio 6 のプロジェクトファイル  sspj からアニメーションデータファイル ssfb ファイルをコンバートします。
-コンバートには Ss6Converter を利用します。
-
-Ss6Converter は SpriteStudio6-SDK に同封するツールです。利用方法に関しては[こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
-
 ### 全体ビルド
 SS6PlayerForWeb/ ディレクトリ上で下記コマンドを実行してください
 
@@ -81,6 +75,13 @@ npm i
 npm run bootstrap
 npm run build
 ```
+
+### アニメーションデータの作成方法
+SpriteStudio 6 のプロジェクトファイル  sspj からアニメーションデータファイル ssfb ファイルをコンバートします。
+コンバートには Ss6Converter を利用します。
+
+Ss6Converter は SpriteStudio6-SDK に同封するツールです。利用方法に関しては[こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio6-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+
 
 ## <a name="use">使用手順</a>
 ### ss6player-pixi
