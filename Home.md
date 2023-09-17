@@ -76,7 +76,6 @@ SS6PlayerForWeb/ ディレクトリ上で下記コマンドを実行してくだ
 
 ```
 npm i
-npm run bootstrap
 npm run build
 ```
 
