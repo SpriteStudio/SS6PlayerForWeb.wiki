@@ -13,7 +13,7 @@ Copyright © CRI Middleware Co., Ltd.
 下記の構成となっています。
 
 - [ss6player-pixi](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ss6player-pixi)
-    - [pixi.js](https://www.pixijs.com/) v7 上でアニメーションを再生するプレイヤーライブラリです。
+    - [pixi.js](https://www.pixijs.com/) v8 上でアニメーションを再生するプレイヤーライブラリです。
 - [ss6player-rpgmakermz](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ss6player-rpgmakermz)
     - [RPGツクールMZ](https://tkool.jp/mz/) 上でアニメーションを再生するプラグインです。
 - [ss6player-viewer](https://github.com/SpriteStudio/SS6PlayerForWeb/tree/master/packages/ss6player-viewer)
