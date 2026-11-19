@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> 後継の **SpriteStudio Player for Web** へ移行してください。
+>
+> <https://github.com/cri-middleware/SSPlayerForWeb>
+>
+> 移行先のパッケージは次のとおりです。
+>
+> - `ss6player-pixi` → [`@spritestudio/ssplayer-pixi`](https://www.npmjs.com/package/@spritestudio/ssplayer-pixi)
+> - `ss6player-lib` → [`@spritestudio/ssplayer-core`](https://www.npmjs.com/package/@spritestudio/ssplayer-core)
+> - `ss6player-rpgmakermz` → `ssplayer-rmmz`（[RPG ツクール MZ で使う](https://cri-middleware.github.io/SSPlayerForWeb/ja/usage/rmmz)）
+>
+> 移行の手順は [SS6Player からの移行](https://cri-middleware.github.io/SSPlayerForWeb/ja/migration_from_ss6) を参照してください。
+
 ========================================================
 
 # SS6Player For Web
@@ -116,8 +129,7 @@ https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTE
 
 ## <a name="inquiry">お問い合わせ
 
-ご質問、ご要望、不具合のご報告は [Issues](../issues) に投稿してください。  
-非公開でのお問い合わせを希望される場合は、[ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
+ご質問、ご要望、不具合のご報告は [ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
 再現データなどの送付が必要な場合も、上記ヘルプセンター経由でファイルを送信してください。  
 
 ========================================================
