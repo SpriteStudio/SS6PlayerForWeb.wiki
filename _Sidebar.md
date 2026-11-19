@@ -1,6 +1,7 @@
 ### 後継
 - [SpriteStudio Player for Web](https://github.com/cri-middleware/SSPlayerForWeb)
 - [SS6Player からの移行](https://cri-middleware.github.io/SSPlayerForWeb/ja/migration_from_ss6)
+- [SpriteStudio Docs](https://cri-middleware.github.io/SpriteStudio-Docs/ja/)
 
 ### はじめに
 - [概要](Home#about)

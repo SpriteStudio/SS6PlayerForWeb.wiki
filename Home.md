@@ -10,6 +10,8 @@
 > - `ss6player-rpgmakermz` → `ssplayer-rmmz`（[RPG ツクール MZ で使う](https://cri-middleware.github.io/SSPlayerForWeb/ja/usage/rmmz)）
 >
 > 移行の手順は [SS6Player からの移行](https://cri-middleware.github.io/SSPlayerForWeb/ja/migration_from_ss6) を参照してください。
+>
+> プラットフォームごとの Player とツールは [SpriteStudio Docs](https://cri-middleware.github.io/SpriteStudio-Docs/ja/) を参照してください。
 
 ========================================================
 
